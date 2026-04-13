@@ -2,3 +2,4 @@
 log/
 tsp_ga
 .vscode/
+__pycache__/
